@@ -8,7 +8,7 @@ function removeEmojis(text) {
   );
 }
 
-// Countries commonly written at the end of product titles
+// Countries commonly written at the end of product titles update
 const COUNTRIES = [
   "Польша", "Польщі", "Польщу", "Польша",
   "Китай", "Китаю", "Китае",
