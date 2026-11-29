@@ -1,0 +1,4 @@
+
+name = "prom-yml-cleaner-v27"
+main = "worker.js"
+compatibility_date = "2026-11-29"
